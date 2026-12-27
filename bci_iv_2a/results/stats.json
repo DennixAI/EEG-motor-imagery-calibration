@@ -1,0 +1,60 @@
+{
+ "TF none": 0.7483,
+ "TF none seeds": 3,
+ "TF ea_rest": 0.7455,
+ "TF ea_rest seeds": 3,
+ "TF ea_task20": 0.7695,
+ "TF ea_task20 seeds": 3,
+ "TF ea_task": 0.7797,
+ "TF ea_task seeds": 3,
+ "CSP+LDA none": 0.6582,
+ "TS+LR none": 0.6655,
+ "CSP+LDA ea_rest": 0.684,
+ "TS+LR ea_rest": 0.6759,
+ "CSP+LDA ea_task": 0.7207,
+ "TS+LR ea_task": 0.6968,
+ "CSP+LDA ea_task20": 0.7018,
+ "TS+LR ea_task20": 0.6848,
+ "H1 TF ea_task20 > TF none": {
+  "diff": 0.0212,
+  "wins": 15,
+  "ties": 1,
+  "n": 18,
+  "p_one_sided": 0.00242065924215594
+ },
+ "H2 TF ea_task > TF none": {
+  "diff": 0.0314,
+  "wins": 13,
+  "ties": 0,
+  "n": 18,
+  "p_one_sided": 0.006015777587890625
+ },
+ "H3 TF ea_rest > TF none": {
+  "diff": -0.0028,
+  "wins": 8,
+  "ties": 0,
+  "n": 18,
+  "p_one_sided": 0.7217804983806193
+ },
+ "H4 TF none > TS+LR ea_rest": {
+  "diff": 0.0724,
+  "wins": 12,
+  "ties": 0,
+  "n": 18,
+  "p_one_sided": 0.004482269287109375
+ },
+ "extra TF ea_task20 > TF ea_rest": {
+  "diff": 0.024,
+  "wins": 14,
+  "ties": 0,
+  "n": 18,
+  "p_one_sided": 0.005088220197886407
+ },
+ "extra TF none > CSP+LDA ea_task": {
+  "diff": 0.0276,
+  "wins": 11,
+  "ties": 0,
+  "n": 18,
+  "p_one_sided": 0.17327499389648438
+ }
+}

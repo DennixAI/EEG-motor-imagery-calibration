@@ -1,0 +1,8 @@
+# prepared EEG data (download with the prep scripts)
+openbmi/data/
+bci_iv_2a/data/
+# one-time locked-test stamp is created by run_test.sh
+TEST_OPENED
+__pycache__/
+*.pyc
+.DS_Store
